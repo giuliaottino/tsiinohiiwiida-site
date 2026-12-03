@@ -930,7 +930,7 @@ window.TsiinoTranslations = {
       ", que reúne as coletas das expedições do projeto e registros de coleções científicas. Para citar o catálogo, veja": ", which brings together collections from the project's expeditions and records from scientific collections. To cite the catalogue, see",
       "Catálogo · fichas de espécie": "Catalogue · species pages",
       "Por família": "By family",
-      "Pontos e coordenadas de coleta: os mapas das expedições mostram trajetos e o limite do município, não os locais de coleta.": "Collection points and coordinates: the expedition maps show routes and the municipal boundary, not the collection sites.",
+      "Coordenadas, pontos de coleta e trajetos de GPS das expedições: o site mostra apenas o limite do município, e as fotos são publicadas sem dados de localização.": "Coordinates, collection points and GPS routes of the expeditions: the website shows only the municipal boundary, and photos are published without location data.",
       "Ver dados": "View data",
       "Categoria": "Category",
       "Proporção": "Share",
@@ -943,7 +943,7 @@ window.TsiinoTranslations = {
       "Carregando links e registros...": "Loading links and records...",
       "Nenhuma espécie encontrada.": "No species found.",
       "Ver expedição": "View expedition",
-      "O mapa mostra o limite do município e os trajetos percorridos pela expedição. Pontos de coleta não são publicados nesta página.": "The map shows the municipal boundary and the routes travelled by the expedition. Collection points are not published on this page."
+      "O mapa mostra apenas o limite do município. Pontos de coleta, trajetos de GPS e localizações exatas não são publicados.": "The map shows only the municipal boundary. Collection points, GPS routes and exact locations are not published."
     }
   },
   "prefixes": {
@@ -1066,6 +1066,7 @@ window.TsiinoTranslations = {
       "localidade": "locality",
       "Localidade": "Locality",
       "Localidade não informada": "Locality not reported",
+      "Localidade não publicada aqui (consulte o registro de origem)": "Locality not published here (see the source record)",
       "Data não informada": "Date not reported",
       "Coordenadas": "Coordinates",
       "Catálogo": "Catalog number",
@@ -1699,8 +1700,8 @@ window.TsiinoTranslations = {
         "terminal": false
       },
       {
-        "pattern": "^O mapa mostra os trajetos de GPS das expedições[.] As coletas do projeto somam ([0-9  ]+) registros georreferenciados, de ([0-9  ]+) famílias; os pontos de coleta não são publicados[.] Clique em um trajeto para vê-lo em 3D[.]$",
-        "replacement": "The map shows the GPS routes of the expeditions. The project's collections total $1 georeferenced records from $2 families; collection points are not published. Click a route to see it in 3D.",
+        "pattern": "^As expedições aconteceram no município de São Gabriel da Cachoeira \\(AM\\)[.] As coletas do projeto somam ([0-9  ]+) registros, de ([0-9  ]+) famílias[.] Coordenadas, trajetos de GPS e pontos de coleta não são publicados: a localização exata em território indígena é dado sensível e segue a governança CARE do projeto[.]$",
+        "replacement": "The expeditions took place in the municipality of São Gabriel da Cachoeira (AM). The project's collections total $1 records from $2 families. Coordinates, GPS routes and collection points are not published: exact locations in Indigenous territory are sensitive data and follow the project's CARE governance.",
         "flags": "",
         "terminal": true
       },

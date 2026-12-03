@@ -4,13 +4,11 @@
    satélite. De propósito NÃO desenha pontos de coleta, registros nem comunidades:
    localização exata é dado sensível.
 
-   Com data-expedition="<id>", desenha também os trajetos de GPS daquela expedição
-   — os mesmos já publicados no mapa e no módulo 3D de /expedicoes/ (expedicoes/3d/data.js).
-   Só as linhas: nenhum ponto, registro ou foto georreferenciada. O zoom máximo (11)
-   continua baixo de propósito.
+   Governança de dados (CARE): trajetos de GPS também não são desenhados. O antigo
+   atributo data-expedition é ignorado. O zoom máximo (11) continua baixo de propósito.
 
    Uso: <div class="doc-map" data-regional-map data-site-root="../../"
-             [data-expedition="tiquie-julho-2026"] role="region" aria-label="…"></div>
+             role="region" aria-label="…"></div>
    O Leaflet (assets/vendor/leaflet) só é baixado quando o mapa se aproxima da tela.
 */
 (function () {
@@ -34,40 +32,11 @@
           style: { color: "#A93632", weight: 3, opacity: 1, fillColor: "#626A38", fillOpacity: 0.18 }
         }).addTo(map);
         L.control.zoom({ position: "bottomright" }).addTo(map);
-        // A vista é definida uma única vez (nos trajetos, se houver; senão no município).
-        var fallback = function () { map.fitBounds(layer.getBounds(), { padding: [18, 18] }); };
-        trails(el, root, map, fallback);
+        map.fitBounds(layer.getBounds(), { padding: [18, 18] });
       })
       .catch(function () {
         el.textContent = "Não foi possível carregar o mapa.";
       });
-  }
-
-  /* Trajetos da expedição: linhas simples a partir dos dados do módulo 3D. */
-  function trails(el, root, map, fallback) {
-    var id = el.getAttribute("data-expedition");
-    if (!id) { fallback(); return; }
-    function draw() {
-      var all = (window.TSIINO_EXP && window.TSIINO_EXP.expeditions) || [];
-      var exp = all.filter(function (e) { return e.id === id; })[0];
-      if (!exp || !exp.trails || !exp.trails.length) { fallback(); return; }
-      var group = L.featureGroup();
-      exp.trails.forEach(function (trail) {
-        var latlngs = (trail.coords || []).map(function (c) { return [c[1], c[0]]; });
-        if (latlngs.length < 2) return;
-        L.polyline(latlngs, { color: "#11150d", weight: 5, opacity: 0.55, interactive: false }).addTo(group);
-        L.polyline(latlngs, { color: "#e0b354", weight: 2.5, opacity: 1, interactive: false }).addTo(group);
-      });
-      if (!group.getLayers().length) { fallback(); return; }
-      group.addTo(map);
-      map.fitBounds(group.getBounds(), { padding: [28, 28], maxZoom: 11 });
-    }
-    if (window.TSIINO_EXP) { draw(); return; }
-    var js = document.createElement("script");
-    js.src = root + "expedicoes/3d/data.js";
-    js.onload = draw;
-    js.onerror = fallback;
-    document.head.appendChild(js);
   }
 
   function load(el) {
