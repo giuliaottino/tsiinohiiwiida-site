@@ -91,7 +91,17 @@ html body main .exp-section .lead {
   overflow-wrap: break-word;
 }
 
-/* ---------- Mapa (primeira seção) ---------- */
+/* ---------- Território (primeira seção; substituiu o mapa) ---------- */
+html body main #territorio p {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-4) !important;
+  font-size: 1.0625rem !important;
+  line-height: 1.65 !important;
+  color: var(--text) !important;
+}
+html body main #territorio .cell-output-display:last-child p { margin-bottom: 0 !important; }
+
+/* ---------- Mapa (antigo; sem uso desde 2026-12) ---------- */
 html body #mapa-expedicoes .lead { margin-bottom: var(--space-5) !important; }
 
 html body #mapa-expedicoes .leaflet.html-widget,

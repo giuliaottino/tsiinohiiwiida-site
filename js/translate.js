@@ -1066,6 +1066,9 @@ window.TsiinoTranslations = {
       "localidade": "locality",
       "Localidade": "Locality",
       "Localidade não informada": "Locality not reported",
+      "Rios, serras e comunidades": "Rivers, mountains and communities",
+      "Tsiino Hiiwiida, a Cabeça do Cachorro, fica em São Gabriel da Cachoeira (AM), na fronteira do Brasil com a Colômbia e a Venezuela. É o município mais indígena do país, com 23 povos e cerca de 20 línguas, e quase todo o seu território é Terra Indígena. Foi nesta região que Alfred Russel Wallace e Richard Spruce se encontraram, há mais de 170 anos, guiados por indígenas da região. Mesmo assim, boa parte dela continua com poucas coletas botânicas.": "Tsiino Hiiwiida, the Cabeça do Cachorro (Dog's Head), lies in São Gabriel da Cachoeira (Amazonas), on Brazil's border with Colombia and Venezuela. It is the most Indigenous municipality in the country, home to 23 peoples speaking around 20 languages, and almost all of its territory is Indigenous Land. It was here that Alfred Russel Wallace and Richard Spruce met more than 170 years ago, guided by local Indigenous people. Even so, much of the region still has few botanical collections.",
+      "Sobre uma planície quase toda abaixo de 150 metros, serras isoladas do Escudo das Guianas se erguem entre campinaranas, igapós e florestas de terra firme. As expedições do projeto seguem os rios: quatro foram ao Curicuriari, uma delas à Serra da Bela Adormecida, com as comunidades de Inebo e São Jorge; outra subiu o alto rio Tiquié, afluente do Uaupés, de Matapi do Uaupés a Pari-Cachoeira e Cachoeira Comprida. O rio Içana, território Baniwa, também está nos planos do projeto. Cada viagem é feita com as comunidades que nos recebem.": "From a plain lying almost entirely below 150 metres, isolated mountains of the Guiana Shield rise among campinaranas, igapó flooded forests and terra firme forests. The project's expeditions follow the rivers: four went to the Curicuriari, one of them to the Serra da Bela Adormecida with the communities of Inebo and São Jorge; another travelled up the upper Tiquié, a tributary of the Uaupés, from Matapi do Uaupés to Pari-Cachoeira and Cachoeira Comprida. The Içana River, Baniwa territory, is also in the project's plans. Every trip is made together with the communities that host us.",
       "Localidade não publicada aqui (consulte o registro de origem)": "Locality not published here (see the source record)",
       "Data não informada": "Date not reported",
       "Coordenadas": "Coordinates",
@@ -1700,8 +1703,8 @@ window.TsiinoTranslations = {
         "terminal": false
       },
       {
-        "pattern": "^As expedições aconteceram no município de São Gabriel da Cachoeira \\(AM\\)[.] As coletas do projeto somam ([0-9  ]+) registros, de ([0-9  ]+) famílias[.] Coordenadas, trajetos de GPS e pontos de coleta não são publicados: a localização exata em território indígena é dado sensível e segue a governança CARE do projeto[.]$",
-        "replacement": "The expeditions took place in the municipality of São Gabriel da Cachoeira (AM). The project's collections total $1 records from $2 families. Coordinates, GPS routes and collection points are not published: exact locations in Indigenous territory are sensitive data and follow the project's CARE governance.",
+        "pattern": "^Até agora, as coletas do projeto somam ([0-9  ]+) registros, de ([0-9  ]+) famílias[.] Os locais exatos de coleta não são publicados: em território indígena, a localização é dado sensível e segue a governança CARE do projeto[.]$",
+        "replacement": "So far, the project's collections total $1 records from $2 families. Exact collection sites are not published: in Indigenous territory, location is sensitive data and follows the project's CARE governance.",
         "flags": "",
         "terminal": true
       },
